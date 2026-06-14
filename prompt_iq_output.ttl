@@ -1,0 +1,7 @@
+@prefix ns1: <http://spglobal.com/ontology/property/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://spglobal.com/kb/company/Apple_Inc> ns1:has_CEO <http://spglobal.com/kb/company/Tim_Cook> ;
+    ns1:has_EBITDA "30.5"^^xsd:float ;
+    ns1:reports_in_currency "USD"^^xsd:string .
+

@@ -1,0 +1,7 @@
+@prefix company: <http://spglobal.com/kb/company/> .
+@prefix prop: <http://spglobal.com/ontology/property/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://spglobal.com/kb/company/Apple_Inc.> prop:has_Ticker company:AAPL ;
+    prop:reports_in_currency "USD"^^xsd:string .
+

@@ -1,3 +1,5 @@
+#  THIS MODULE IS OPTIMIZED FOR DETERMINISTIC PROMPTIQ EXTRACTION 
+
 import spacy
 
 # 1. Initialize a blank English NLP pipeline
